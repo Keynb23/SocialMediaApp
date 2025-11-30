@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignalR Social App</title>
+    <link rel="stylesheet" href="app.css">
+    <script src="https://cdn.jsdelivr.net/npm/@microsoft/signalr@7.0.12/dist/browser/signalr.min.js"></script>
+</head>
+<body>
+    <div id="app">
+        <h1>Real-Time Posts</h1>
+        
+        <form id="post-form">
+            <input type="text" id="username-input" placeholder="Your Name" required>
+            <textarea id="content-input" placeholder="What's on your mind?" required></textarea>
+            <button type="submit">Post</button>
+        </form>
+
+        <hr>
+
+        <h2>Feed</h2>
+        <div id="posts-container">
+            </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+// settings.json
+
+{
+    "dotnet.preferContainerized": false, 
+    "dotnet.dotnetPath": "C:\\Program Files\\dotnet" 
+}

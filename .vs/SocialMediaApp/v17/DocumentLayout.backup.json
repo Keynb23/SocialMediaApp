@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\keynb\\OneDrive\\Desktop\\Coding\\Projects\\C#\\SocialMediaApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA7D3EF-711D-4F84-B786-A7F8C5BC8543}|SocialMediaApp\\SocialMediaApp.csproj|c:\\users\\keynb\\onedrive\\desktop\\coding\\projects\\c#\\socialmediaapp\\socialmediaapp\\hub\\posthub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BA7D3EF-711D-4F84-B786-A7F8C5BC8543}|SocialMediaApp\\SocialMediaApp.csproj|solutionrelative:socialmediaapp\\hub\\posthub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA7D3EF-711D-4F84-B786-A7F8C5BC8543}|SocialMediaApp\\SocialMediaApp.csproj|c:\\users\\keynb\\onedrive\\desktop\\coding\\projects\\c#\\socialmediaapp\\socialmediaapp\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BA7D3EF-711D-4F84-B786-A7F8C5BC8543}|SocialMediaApp\\SocialMediaApp.csproj|solutionrelative:socialmediaapp\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA7D3EF-711D-4F84-B786-A7F8C5BC8543}|SocialMediaApp\\SocialMediaApp.csproj|c:\\users\\keynb\\onedrive\\desktop\\coding\\projects\\c#\\socialmediaapp\\socialmediaapp\\services\\ipostservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BA7D3EF-711D-4F84-B786-A7F8C5BC8543}|SocialMediaApp\\SocialMediaApp.csproj|solutionrelative:socialmediaapp\\services\\ipostservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA7D3EF-711D-4F84-B786-A7F8C5BC8543}|SocialMediaApp\\SocialMediaApp.csproj|c:\\users\\keynb\\onedrive\\desktop\\coding\\projects\\c#\\socialmediaapp\\socialmediaapp\\services\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BA7D3EF-711D-4F84-B786-A7F8C5BC8543}|SocialMediaApp\\SocialMediaApp.csproj|solutionrelative:socialmediaapp\\services\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA7D3EF-711D-4F84-B786-A7F8C5BC8543}|SocialMediaApp\\SocialMediaApp.csproj|c:\\users\\keynb\\onedrive\\desktop\\coding\\projects\\c#\\socialmediaapp\\socialmediaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BA7D3EF-711D-4F84-B786-A7F8C5BC8543}|SocialMediaApp\\SocialMediaApp.csproj|solutionrelative:socialmediaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1BA7D3EF-711D-4F84-B786-A7F8C5BC8543}|SocialMediaApp\\SocialMediaApp.csproj|c:\\users\\keynb\\onedrive\\desktop\\coding\\projects\\c#\\socialmediaapp\\socialmediaapp\\socialmediaapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1BA7D3EF-711D-4F84-B786-A7F8C5BC8543}|SocialMediaApp\\SocialMediaApp.csproj|solutionrelative:socialmediaapp\\socialmediaapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PostHub.cs",
+              "DocumentMoniker": "C:\\Users\\keynb\\OneDrive\\Desktop\\Coding\\Projects\\C#\\SocialMediaApp\\SocialMediaApp\\Hub\\PostHub.cs",
+              "RelativeDocumentMoniker": "SocialMediaApp\\Hub\\PostHub.cs",
+              "ToolTip": "C:\\Users\\keynb\\OneDrive\\Desktop\\Coding\\Projects\\C#\\SocialMediaApp\\SocialMediaApp\\Hub\\PostHub.cs",
+              "RelativeToolTip": "SocialMediaApp\\Hub\\PostHub.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T05:01:31.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SocialMediaApp",
+              "DocumentMoniker": "C:\\Users\\keynb\\OneDrive\\Desktop\\Coding\\Projects\\C#\\SocialMediaApp\\SocialMediaApp\\SocialMediaApp.csproj",
+              "RelativeDocumentMoniker": "SocialMediaApp\\SocialMediaApp.csproj",
+              "ToolTip": "C:\\Users\\keynb\\OneDrive\\Desktop\\Coding\\Projects\\C#\\SocialMediaApp\\SocialMediaApp\\SocialMediaApp.csproj",
+              "RelativeToolTip": "SocialMediaApp\\SocialMediaApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T05:01:01.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PostService.cs",
+              "DocumentMoniker": "C:\\Users\\keynb\\OneDrive\\Desktop\\Coding\\Projects\\C#\\SocialMediaApp\\SocialMediaApp\\Services\\PostService.cs",
+              "RelativeDocumentMoniker": "SocialMediaApp\\Services\\PostService.cs",
+              "ToolTip": "C:\\Users\\keynb\\OneDrive\\Desktop\\Coding\\Projects\\C#\\SocialMediaApp\\SocialMediaApp\\Services\\PostService.cs",
+              "RelativeToolTip": "SocialMediaApp\\Services\\PostService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAA1wEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T04:49:48.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IPostServices.cs",
+              "DocumentMoniker": "C:\\Users\\keynb\\OneDrive\\Desktop\\Coding\\Projects\\C#\\SocialMediaApp\\SocialMediaApp\\Services\\IPostServices.cs",
+              "RelativeDocumentMoniker": "SocialMediaApp\\Services\\IPostServices.cs",
+              "ToolTip": "C:\\Users\\keynb\\OneDrive\\Desktop\\Coding\\Projects\\C#\\SocialMediaApp\\SocialMediaApp\\Services\\IPostServices.cs",
+              "RelativeToolTip": "SocialMediaApp\\Services\\IPostServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T04:49:40.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\keynb\\OneDrive\\Desktop\\Coding\\Projects\\C#\\SocialMediaApp\\SocialMediaApp\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "SocialMediaApp\\Models\\Post.cs",
+              "ToolTip": "C:\\Users\\keynb\\OneDrive\\Desktop\\Coding\\Projects\\C#\\SocialMediaApp\\SocialMediaApp\\Models\\Post.cs",
+              "RelativeToolTip": "SocialMediaApp\\Models\\Post.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T04:46:12.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\keynb\\OneDrive\\Desktop\\Coding\\Projects\\C#\\SocialMediaApp\\SocialMediaApp\\Program.cs",
+              "RelativeDocumentMoniker": "SocialMediaApp\\Program.cs",
+              "ToolTip": "C:\\Users\\keynb\\OneDrive\\Desktop\\Coding\\Projects\\C#\\SocialMediaApp\\SocialMediaApp\\Program.cs",
+              "RelativeToolTip": "SocialMediaApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T04:25:22.402Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
